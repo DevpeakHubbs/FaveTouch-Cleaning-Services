@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaveTouch Cleaning Services | Imo & Abia States</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #2a9d8f;
+            --secondary: #264653;
+            --accent: #e9c46a;
+            --light: #f8f9fa;
+            --dark: #343a40;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        
+        .logo-text h1 {
+            color: var(--secondary);
+            font-size: 28px;
+            line-height: 1.2;
+        }
+        
+        .logo-text p {
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--secondary);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(42, 157, 143, 0.85), rgba(38, 70, 83, 0.9)), url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--secondary);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #f4b824;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Services & Pricing */
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            color: var(--secondary);
+            font-size: 36px;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background-color: var(--primary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .pricing-section {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .pricing-table {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .pricing-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .pricing-header h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .price {
+            font-size: 42px;
+            font-weight: 700;
+        }
+        
+        .price span {
+            font-size: 16px;
+            font-weight: 400;
+        }
+        
+        .pricing-body {
+            padding: 30px;
+        }
+        
+        .pricing-body ul {
+            list-style: none;
+        }
+        
+        .pricing-body li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+        
+        .pricing-body li:last-child {
+            border-bottom: none;
+        }
+        
+        .pricing-body li i {
+            color: var(--primary);
+            margin-right: 10px;
+            font-size: 18px;
+        }
+        
+        .pricing-footer {
+            padding: 0 30px 30px;
+            text-align: center;
+        }
+        
+        /* Locations */
+        .locations-section {
+            padding: 100px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .locations-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .location-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+        
+        .location-card:hover {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .location-icon {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(42, 157, 143, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 32px;
+            color: var(--primary);
+        }
+        
+        .location-card h3 {
+            color: var(--secondary);
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .location-card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            margin-top: 40px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(42, 157, 143, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h4 {
+            color: var(--secondary);
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h3 {
+            font-size: 22px;
+            margin-bottom: 25px;
+            color: var(--accent);
+        }
+        
+        .footer-col p {
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.7;
+            font-size: 14px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            nav ul {
+                gap: 20px;
+            }
+            
+            .hero h2 {
+                font-size: 36px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px 0;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+                padding: 20px;
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.3s;
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 0;
+            }
+            
+            nav li {
+                padding: 15px 0;
+                border-bottom: 1px solid #eee;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero h2 {
+                font-size: 32px;
+            }
+            
+            .pricing-section, .locations-section, .contact-section {
+                padding: 70px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 32px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+            
+            .section-title h2 {
+                font-size: 28px;
+            }
+            
+            .price {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>FaveTouch</h1>
+                    <p>Cleaning Services</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services & Pricing</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="btn">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Professional Cleaning Services in Imo & Abia States</h2>
+            <p>Experience the FaveTouch difference with our thorough, reliable, and affordable cleaning services for homes and offices across Southeastern Nigeria.</p>
+            <a href="#services" class="btn">View Our Services</a>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section class="pricing-section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services & Pricing</h2>
+                <p>We offer flexible cleaning packages tailored to your needs. All prices are per cleaning session.</p>
+            </div>
+            
+            <div class="pricing-table">
+                <!-- Self Contain -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Self Contain</h3>
+                        <div class="price">₦8,000<span>/session</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Bedroom cleaning</li>
+                            <li><i class="fas fa-check"></i> Kitchen deep clean</li>
+                            <li><i class="fas fa-check"></i> Bathroom sanitization</li>
+                            <li><i class="fas fa-check"></i> Floor mopping & vacuuming</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- 1 Bedroom Apartment -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>1 Bedroom Apartment</h3>
+                        <div class="price">₦15,000<span>/session</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> All Self Contain services</li>
+                            <li><i class="fas fa-check"></i> Additional bedroom cleaning</li>
+                            <li><i class="fas fa-check"></i> Window cleaning (interior)</li>
+                            <li><i class="fas fa-check"></i> Furniture dusting</li>
+                            <li><i class="fas fa-check"></i> Balcony/terrace cleaning</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- 2 Bedroom Apartment -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>2 Bedroom Apartment</h3>
+                        <div class="price">₦20,000<span>/session</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> All 1 Bedroom services</li>
+                            <li><i class="fas fa-check"></i> Two bedrooms cleaning</li>
+                            <li><i class="fas fa-check"></i> Wardrobe organization</li>
+                            <li><i class="fas fa-check"></i> Appliance exterior cleaning</li>
+                            <li><i class="fas fa-check"></i> Light fixture dusting</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- 3 Bedroom Apartment -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>3 Bedroom Apartment</h3>
+                        <div class="price">₦25,000<span>/session</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> All 2 Bedroom services</li>
+                            <li><i class="fas fa-check"></i> Three bedrooms cleaning</li>
+                            <li><i class="fas fa-check"></i> Additional living areas</li>
+                            <li><i class="fas fa-check"></i> Cabinet interior cleaning</li>
+                            <li><i class="fas fa-check"></i> Baseboard cleaning</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px; font-style: italic; color: #666;">
+                <p><strong>Note:</strong> Prices for larger properties (4+ bedrooms, offices, commercial spaces) available upon request. Discounts available for regular weekly/monthly bookings.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Service Locations</h2>
+                <p>We proudly serve residential and commercial clients across Imo and Abia States</p>
+            </div>
+            
+            <div class="locations-container">
+                <div class="location-card">
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Imo State</h3>
+                    <p>We provide professional cleaning services across Imo State including Owerri, Orlu, Okigwe, and surrounding areas.</p>
+                    <div style="text-align: left; margin-top: 20px;">
+                        <h4 style="color: var(--secondary); margin-bottom: 10px;">Areas we cover:</h4>
+                        <ul style="list-style: none; color: #666;">
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Owerri Capital City</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Orlu</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Okigwe</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Mbaise</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Ideato</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Abia State</h3>
+                    <p>Our cleaning teams are available throughout Abia State including Umuahia, Aba, Ohafia, and neighboring communities.</p>
+                    <div style="text-align: left; margin-top: 20px;">
+                        <h4 style="color: var(--secondary); margin-bottom: 10px;">Areas we cover:</h4>
+                        <ul style="list-style: none; color: #666;">
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Umuahia (Capital)</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Aba</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Ohafia</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Arochukwu</li>
+                            <li><i class="fas fa-check" style="color: var(--primary); margin-right: 8px;"></i> Isuikwuato</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us to schedule a cleaning or request a custom quote</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone Numbers</h4>
+                            <p>+234 816 329 4684</p>
+                            <p>+234 814 492 8643</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Address</h4>
+                            <p>favoutogbonna@gmail.com</p>
+                            <p>bookings@favetouchcleaning.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                            <p>Saturday: 9:00 AM - 4:00 PM</p>
+                            <p>Sunday: Emergency services only</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Quick Response</h4>
+                            <p>We typically respond to inquiries within 1-2 hours during business hours.</p>
+                            <a href="#contact" class="btn" style="margin-top: 10px;">Book a Cleaning</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 style="color: var(--secondary); margin-bottom: 20px; font-size: 24px;">Request a Quote</h3>
+                    <form id="quoteForm" style="background-color: #f8f9fa; padding: 30px; border-radius: 10px;">
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Full Name</label>
+                            <input type="text" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Phone Number</label>
+                            <input type="tel" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;" placeholder="Enter your phone number" required>
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Email Address</label>
+                            <input type="email" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;" placeholder="Enter your email address">
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Property Type</label>
+                            <select style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;" required>
+                                <option value="">Select property type</option>
+                                <option value="self_contain">Self Contain</option>
+                                <option value="1_bedroom">1 Bedroom Apartment</option>
+                                <option value="2_bedroom">2 Bedroom Apartment</option>
+                                <option value="3_bedroom">3 Bedroom Apartment</option>
+                                <option value="4plus_bedroom">4+ Bedroom Apartment</option>
+                                <option value="office">Office/Commercial</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Location</label>
+                            <select style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;" required>
+                                <option value="">Select location</option>
+                                <option value="imo">Imo State</option>
+                                <option value="abia">Abia State</option>
+                            </select>
+                        </div>
+                        
+                        <div style="margin-bottom: 25px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--secondary);">Additional Notes</label>
+                            <textarea style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; min-height: 120px;" placeholder="Any special requests or details about your cleaning needs"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Request Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>FaveTouch Cleaning</h3>
+                    <p>Professional cleaning services in Imo and Abia States. We deliver exceptional cleaning results with attention to detail and customer satisfaction.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services & Pricing</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#contact">Book a Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Self Contain Cleaning</a></li>
+                        <li><a href="#services">1 Bedroom Cleaning</a></li>
+                        <li><a href="#services">2 Bedroom Cleaning</a></li>
+                        <li><a href="#services">3+ Bedroom Cleaning</a></li>
+                        <li><a href="#contact">Office/Commercial Cleaning</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> +234 816 329 4684</p>
+                    <p><i class="fas fa-envelope" style="margin-right: 10px;"></i> favoutogbonna@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Serving Imo & Abia States, Nigeria</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 FaveTouch Cleaning Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Form submission
+        const quoteForm = document.getElementById('quoteForm');
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your request! We will contact you within 1-2 hours to discuss your cleaning needs and provide a quote.');
+            quoteForm.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
